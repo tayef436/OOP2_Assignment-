@@ -160,9 +160,7 @@ Change `Data Source` if you want to use a different SQL Server instance.
 ---
 
 ## 👤 Author
-
-****Md Khalakun Nur Chy**
-GitHub: [@tayef436](https://github.com/tayef436)
+**Md Khalakun Nur Chy** GitHub: @tayef436
 ---
 
 ## 📄 License
